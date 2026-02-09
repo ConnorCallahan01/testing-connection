@@ -1,2 +1,12 @@
 # testing-connection
-Oliver project repository for b221e90f-b09a-48ae-9338-52c825d2fbb1
+
+Oliver project repository.
+
+## Folder Structure
+
+- `repository/workflow-analysis/`
+- `repository/business-case/`
+- `repository/ai-opportunity-assessment/`
+- `repository/functional-prototype/`
+- `repository/technical-specifications/`
+- `repository/meeting-notes/`
